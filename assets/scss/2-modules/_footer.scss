@@ -27,6 +27,45 @@ a.footer-link {
   }
 }
 
+.footer-social-links img {
+  transition: transform ease-in-out .2s;
+}
+
+.footer-social-links:hover img,
+.footer-social-links:focus-visible img {
+  transform: scale(1.1);
+}
+
+.footer-social-links {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 6px;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  text-decoration: none;
+}
+
+.footer-icons {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.footer-social-links:focus,
+.footer-social-links:focus-visible {
+  box-shadow: none;
+}
+
+.footer-social-links:focus-visible {
+  outline: 3px solid #0d6efd;
+  /* high-contrast ring (at least 3:1) */
+  outline-offset: 3px;
+  border-radius: 50%;
+}
+
 .footer-heading {
   transition-property: color;
   transition-timing-function: ease;
