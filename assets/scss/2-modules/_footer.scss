@@ -141,12 +141,6 @@ a.footer-link {
   }
 }
 
-.footer-heading {
-  transition-property: color;
-  transition-timing-function: ease;
-  transition-duration: .3s;
-}
-
 a.footer-social-links, a.footer-social-links .footer-icons {
   text-decoration: none !important; // Get rid of default link-underline on hover
 }
@@ -154,6 +148,12 @@ a.footer-social-links, a.footer-social-links .footer-icons {
 a.footer-social-links:hover .footer-icons {
   text-decoration: none !important;
   background-color: $primary-blue;
+}
+
+.footer-heading {
+  transition-property: color;
+  transition-timing-function: ease;
+  transition-duration: .3s;
 }
 
 .footer__mobile--margin-bottom {
