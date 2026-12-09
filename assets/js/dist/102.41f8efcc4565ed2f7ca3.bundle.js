@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(self.webpackChunkkcc_gem_theme)?self.webpackChunkkcc_gem_theme:self.webpackChunkkcc_gem_theme=[]).push([[102],{2102:function(e,n){const c=document.getElementById("currentYear");n.default=function(){const e=(new Date).getFullYear();c.innerHTML!==`${e}`&&(c.innerHTML=e)}}}]);

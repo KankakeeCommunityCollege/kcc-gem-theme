@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(self.webpackChunkkcc_gem_theme)?self.webpackChunkkcc_gem_theme:self.webpackChunkkcc_gem_theme=[]).push([[143],{6143:function(e,t){t.default=function(){const e=document.querySelectorAll("img[data-src]");for(let t of e)t.setAttribute("src",t.getAttribute("data-src")),t.onload=function(){t.removeAttribute("data-src")}}}}]);
